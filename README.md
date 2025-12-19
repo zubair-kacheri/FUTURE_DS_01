@@ -72,7 +72,7 @@ The dashboard is designed to help **business owners and decision-makers** quickl
 
 ## Dataset
 
-* Superstore sales dataset
+* Superstore sales dataset [View Data_set](https://github.com/zubair-kacheri/FUTURE_DS_01/blob/main/superstore.xls)
 * Includes orders, People ( regional inchargers / managers ) and returns 
 
 ---
